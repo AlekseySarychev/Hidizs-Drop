@@ -1,0 +1,10 @@
+out/
+*.user
+*.pdb
+__pycache__/
+*.torrent
+*.log
+*.zip
+*.exe
+*.ico
+.env*
